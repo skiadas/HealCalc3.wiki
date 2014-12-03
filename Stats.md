@@ -4,30 +4,30 @@ Also lists classes that get more of the stat.
 
 Should account for bonuses
 
-# Spirit
+### Spirit
 
 TODO
 
-# Critical Strike
+### Critical Strike
 
 TODO
 
-# Multistrike
+### Multistrike
 
 TODO
 
-# Versatility
+### Versatility
 
 TODO
 
-# Haste
+### Haste
 
 TODO
 
-# Mastery
+### Mastery
 
 TODO
 
-# Spellpower
+### Spellpower
 
 TODO

@@ -1,5 +1,5 @@
 
-# Healing formulas
+### Healing formulas
 
 The starting formula for a heal is the "base heal" amount:
 
@@ -17,7 +17,7 @@ AvgHeal = coef * SP * (1 + C) * (1 + M) * (1 + V) * specials
 
 This is further multiplied by the number of targets and possibly the number of "ticks", if it is a spell with a fixed number of occurences.
 
-## Multistrike
+#### Multistrike
 
 Multistrike gives you two extra chances for a heal for 30% of the normal value.
 
@@ -31,6 +31,6 @@ AvgHeal = coef * SP * (1 + C) * (1 + M) * (1 + V) * (1 + 0.6 * MS) * specials
 
 In case the heal may proc other effects, we need to take into account the extra chance of procs. Assuming a proc does an average effect of H, then we need to add `1.6 * H` to the above amount.
 
-## TODOs
+#### TODOs
 
 How DOTs scale.

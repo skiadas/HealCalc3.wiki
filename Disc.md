@@ -1,10 +1,10 @@
 List the particulars of Disc.
 
-## Buffs / Settings
+### Buffs / Settings
 
 
 
-### Buffs
+#### Buffs
 
 List special buffs that Disc gets, that should affect the formulas
 
@@ -14,125 +14,125 @@ TODO
 
 Intellect increased by 5%
 
-#### Grace
+##### Grace
 
 Increases healing and absorbs by 30%
 
 TODO: Does it work on all spells? How does it interact with Spirit Shell?
 
-#### Enlightenment
+##### Enlightenment
 
 - Prayer of Healing has 10% increased crit chance
 - Gain 5% more crit strike stat from all sources
 
-#### Spiritual Healing
+##### Spiritual Healing
 
 25% increased healing from Heal, Flash Heal, Prayer of Mending
 
-#### Enhanced Focused Will
+##### Enhanced Focused Will
 
 Increases damage by 5% per stack of Will (triggers from taking damage, 2 stacks maximum)
 
-#### Evangelism
+##### Evangelism
 
 TODO
 
-#### Archangel
+##### Archangel
 
 TODO
 
-#### Empowered Archangel
+##### Empowered Archangel
 
 Next PoH or FH after Archangel 100% crit.
 
-#### Borrowed Time
+##### Borrowed Time
 
 40% more of the haste stat from all sources
 
-### Settings
+#### Settings
 
 List customizable settings that Disc should have
 
 TODO
 
-#### Glyph of Penance
+##### Glyph of Penance
 
 Cost increased 20%
 
-#### Glyph of Prayer of Mending
+##### Glyph of Prayer of Mending
 
 One fewer charge, but 60% more healing on first target.
 
-#### Glyph of Inquisitor
+##### Glyph of Inquisitor
 
 Initial damage from PW:Solace and Holy Fire 25% increased.
 
 TODO: Does it translate to healing?
 
-## Mastery
+### Mastery
 
 Shield Mastery: TODO
 
-## Spells
+### Spells
 
 List the spells to include, their coefficient, cast time and other particulars
 
-#### Penance
+##### Penance
 
 TODO
 
-#### Flash Heal
+##### Flash Heal
 
 TODO
 
-#### Heal
+##### Heal
 
 TODO
 
-#### Prayer of Healing
+##### Prayer of Healing
 
 - Increased crit chance 10%
 
 TODO
 
-#### Prayer of Mending
+##### Prayer of Mending
 
 TODO
 
-#### Holy Fire
+##### Holy Fire
 
-#### Power Word: Solace
+##### Power Word: Solace
 
-#### Smite
+##### Smite
 
-#### Power Word: Shield
-
-TODO
-
-#### Holy Nova
+##### Power Word: Shield
 
 TODO
 
-#### Cascade
+##### Holy Nova
 
 TODO
 
-#### Halo
+##### Cascade
 
 TODO
 
-#### Divine Star
+##### Halo
 
 TODO
 
-#### Clarity of Will
+##### Divine Star
+
+TODO
+
+##### Clarity of Will
 
 TODO: How to factor this in?
 
-#### Saving Grace
+##### Saving Grace
 
 TODO
 
-#### Words of Mending
+##### Words of Mending
 
 TODO
