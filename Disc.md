@@ -10,7 +10,7 @@ List special buffs that Disc gets, that should affect the formulas
 
 TODO
 
-#### Mysticism
+##### Mysticism
 
 Intellect increased by 5%
 
