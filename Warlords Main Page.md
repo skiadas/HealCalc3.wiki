@@ -1,4 +1,4 @@
-# Warlords Main Page
+Main page for HealCalc-related information for Warlords. This is the starting page to find information about the formulas used etc.
 
 - [[General formulas|General formulas]]
 - [[Stats and scaling|Stats]]
