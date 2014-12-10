@@ -160,7 +160,7 @@ TODO
 - Mana cost: 2.4% of base. 2.4% * 160000 = 3840
 - Cast time: instant
 - Coeff: 7.8
-- Cannot multistrike
+- Can multistrike, can crit
 - Scales with versatility
 - No other factors (just shield mastery, sp, vers)
 
