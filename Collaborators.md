@@ -2,6 +2,6 @@
 
 Main classes: Disc, Druid
 
-### @yourGithubName
+### @mariajm
 
-List here what areas you want/can contribute to
+Disc/Holy for now
