@@ -11,3 +11,5 @@ Main page for HealCalc-related information for Warlords. This is the starting pa
   - [[Shaman|Shaman]]
   - [[Pally|Pally]]
   - [[Monk|Monk]]
+
+[[Help us out!|How to help]]
