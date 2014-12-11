@@ -185,7 +185,7 @@ TODO
 - Targets: up to 30
 - Other factors: 1.3 (grace)
 - Cooldown: 25 secs
-- TODO: Cannot multistrike (confirm?), can crit
+- TODO: Can multistrike, can crit
 
 TODO: Customizable setting for number of targets
 
