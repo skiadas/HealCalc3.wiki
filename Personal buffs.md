@@ -1,3 +1,15 @@
-TODO
-
-Should list things like food buff & flask
+- Flask: 250 intellect
+- Food: 100 of secondary stat. Different for each spec?
+   - Disc: Crit
+   - Holy: ? Probably Multi?
+   - Druid: Haste
+   - Shaman: Mastery
+   - Pally: Crit
+   - Monk: ?
+- Weapon enchants:
+   - Spirit: 1044 for 20 seconds. Procs roughly every 2 minutes? Around 17% uptime?
+   - Other options? Or just default to spirit?
+- Other buffs?
+- Race buffs:
+   - Dranaei: +65 intellect
+   - TODO:
