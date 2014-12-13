@@ -7,8 +7,10 @@
    - Pally: Crit
    - Monk: ?
 - Weapon enchants:
-   - Spirit: 1044 for 20 seconds. Procs roughly every 2 minutes? Around 17% uptime?
+   - Spirit: 500 spirit, about 35% uptime
    - Other options? Or just default to spirit?
+- Trinkets:
+   - Spirit: 1044 for 20 seconds. Procs roughly every 2 minutes? Around 17% uptime?
 - Other buffs?
 - Race buffs:
    - Dranaei: +65 intellect
