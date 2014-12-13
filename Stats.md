@@ -8,6 +8,16 @@ Should account for bonuses
 
 1094 base intellect (1042 if you take out the 5%). All classes get 5% extra int if wearing the appropriate type of gear.
 
+Raid-wide buff gives us an extra 5% on top of all that.
+
+Heroic presence: Plus 65 int
+
+Basic formula:
+
+```
+Int = (1042 + GearInt + HeroicPresence? + delta) * 1.05 * 1.05 (raid buff)
+```
+
 1 Intellect gives 1 Spellpower
 
 ### Spirit
