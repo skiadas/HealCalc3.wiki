@@ -122,7 +122,7 @@ TODO
 - Mana cost: 2.4% of base = 2.4% * 160000 = 3840
 - Cast time: 1.5 seconds
 - Coeff: 0.833?
-- Targets: 6 (5 glyphed)
+- Targets: 5 (4 glyphed)
 - Other factors: 1.3 (Grace), 1.25 (Spiritual Healing)
 - Note: In-game tooltip is wrong, wowhead link not clear. Best way to test: Get hit.
 
