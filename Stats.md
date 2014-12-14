@@ -66,6 +66,8 @@ Gain 0.01% for each haste stat
 
 The resulting percent is multiplicative with other haste effects.
 
+Druids get 5% more of the stat
+
 TODO: List which classes get bonus!
 
 ### Mastery
