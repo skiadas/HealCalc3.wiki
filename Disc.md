@@ -84,7 +84,7 @@ List the spells to include, their coefficient, cast time and other particulars
 - Mana cost: 1.2% of base = 1.2% * 160000 = 1920
 - 20% more expensive (2304) with glyph
 - Cast time: 2 seconds
-- 3 ticks, each with coef 2.2 (220%)  (In-game looks more like 2.48)
+- 3 ticks, each with coef 2.2 (220%)  (In-game looks more like 2.6)
 - Other factors: 1.3 (Grace), ?
 
 - Offensive Penance coef: 3.678 for all 3 ticks (1.226) (and no Grace)
