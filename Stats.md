@@ -72,6 +72,8 @@ TODO: List which classes get bonus!
 
 Each point of mastery stat gives 0.00909 of "mastery", and intermediate score. Also everyone starts with 8 units of this mastery.
 
+Raid buff gives another 550 mastery, which is 5 units.
+
 This score is then converted to a percentage with different factors for each spec:
 
 - Disc: times 0.8% for the heal part, 1.6% for the shield
