@@ -31,6 +31,11 @@ AvgHeal = coef * SP * (1 + C) * (1 + M) * (1 + V) * (1 + 0.6 * MS) * specials
 
 In case the heal may proc other effects, we need to take into account the extra chance of procs. Assuming a proc does an average effect of H, then we need to add `1.6 * H` to the above amount.
 
-#### TODOs
+#### Heal over time
 
-How DOTs scale.
+Dots and hots, when they expire, get a final tick whose amount is proportional to the percent of time since the last tick, compared to the overall time between ticks. The bottom line is that the overall healing from a hot is directly proportional to the amount of haste, so the formula for hots becomes:
+
+```
+AvgHotHeal = coef * SP * (1 + C) * (1 + M) * (1 + V) * (1 + 0.6 * MS) * (1 + Haste) * specials
+```
+
