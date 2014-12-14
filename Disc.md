@@ -87,6 +87,8 @@ List the spells to include, their coefficient, cast time and other particulars
 - 3 ticks, each with coef 2.2 (220%)  (In-game looks more like 2.48)
 - Other factors: 1.3 (Grace), ?
 
+- Offensive Penance coef: 3.678 for all 3 ticks (1.226) (and no Grace)
+
 TODO
 
 ##### Flash Heal
