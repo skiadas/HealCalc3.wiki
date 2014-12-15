@@ -72,7 +72,7 @@ List the spells to include, their coefficient, cast time and other particulars
 
 ##### Lifebloom
 
-- Mana cost: 4.5% base mana = 4.5% * 60000 = 2700
+- Mana cost: 4.5% base mana = 4.5% * 32000 = 1440
 - Coef: 5.50935 over 15 seconds, ticks every second  (TODO: confirm)
 - Upon expiration: Heals coef 2.011 (TODO: Confirm and look for factors)
 - Cast time: Instant
@@ -80,7 +80,7 @@ List the spells to include, their coefficient, cast time and other particulars
 
 ##### Wild Growth
 
-- Mana cost: 37.75% base mana = 37.75% * 60000 = 22650
+- Mana cost: 37.75% base mana = 37.75% * 32000 = 12080
 - Targets: 5 (6 if glyphed)
 - Healing amount reduced over time. (TODO: How does that play out with new hot system?)
 - Coef: 2.8 over 7 seconds, ticks every second (TODO: confirm)
@@ -90,14 +90,14 @@ List the spells to include, their coefficient, cast time and other particulars
 
 ##### Wild Mushroom
 
-- Mana cost: 21.6% base mana = 21.6% * 60000 = 12960
+- Mana cost: 21.6% base mana = 21.6% * 32000 = 6912
 - Targets: 3
 - Coef: 3.5 * 0.12 every 2 seconds for 30 seconds
 - Cast time: Instant
 
 ##### Tranquility
 
-- Mana cost: 18.4% of base mana = 18.4% * 60000 = 11040
+- Mana cost: 18.4% of base mana = 18.4% * 32000 = 5888
 - Targets: All raid
 - Coef: 2.502 every 2 seconds, for 8 seconds
 - Cast time: 8 seconds
@@ -105,20 +105,20 @@ List the spells to include, their coefficient, cast time and other particulars
 
 ##### Swiftmend
 
-- Mana cost: 13% of base mana = 13% * 60000 = 7800
+- Mana cost: 13% of base mana = 13% * 32000 = 4160
 - Coef: 3.5
 - Cast time: Instant
 - Cooldown: 15 seconds
 
 ##### Rejuvenation
 
-- Mana cost: 9.45% of base mana = 9.45% * 60000 = 5670
+- Mana cost: 9.45% of base mana = 9.45% * 32000 = 3024
 - Coef: 2.28 overall, ticks every 3 seconds for 12+3 seconds (+3 with germination??)
 - Cast time: Instant
 
 ##### Regrowth
 
-- Mana cost: 18.63% of base mana = 18.63% * 60000 = 11178
+- Mana cost: 18.63% of base mana = 18.63% * 32000 = 5962
 - Cast time: 1.5 seconds
 - Coef: 2.14812
 - Hot coef: 0.546264 over 12 seconds (tick every 2 seconds)
@@ -129,7 +129,7 @@ List the spells to include, their coefficient, cast time and other particulars
 
 ##### Healing Touch
 
-- Mana cost: 10.35% of base mana = 10.35% * 60000 = 6210
+- Mana cost: 10.35% of base mana = 10.35% * 32000 = 3312
 - Cast time: 2.5 seconds
 - Coef: 3.6
 - Reduces cooldown on Nature's Swiftness by 2 seconds, but probably not affecting us
