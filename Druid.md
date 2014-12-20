@@ -48,7 +48,7 @@ Healing Touch has 20% increased crit chance on target with Lifebloom
 
 List customizable settings that Druids should have
 
-- Nature's Swiftness?
+- Nature's Swiftness: Whether to show HT with it or without
 - Tree of Life?
 - TODO: Decide what to do with Genesis
 - TODO: Decide how to show Lifebloom and what to do about the heal at end
@@ -91,7 +91,7 @@ List the spells to include, their coefficient, cast time and other particulars
 - Cast time: 1.5 seconds
 - 2 more targets under Tree of Life
 
-NOTE: Unlike other hots, WG does not scale with haste. It instead adds a single tick, equal to the last tick.
+NOTE: Unlike other hots, WG does not scale with haste. It instead adds a single tick, equal to the last tick, as long as you have any non-zero haste.
 
 ##### Wild Mushroom
 
@@ -122,7 +122,7 @@ NOTE: Unlike other hots, WG does not scale with haste. It instead adds a single 
 
 - Mana cost: 9.45% of base mana = 9.45% * 32000 = 3024
 - Coef: 2.28 overall, ticks every 3 seconds for 12+3 seconds
-- Germination: +3 seconds
+- Germination: +3 seconds (TODO: Need to incorporate it)
 - Cast time: Instant
 - Other factors: 1.1
 
@@ -132,7 +132,8 @@ NOTE: Unlike other hots, WG does not scale with haste. It instead adds a single 
 - Cast time: 1.5 seconds
 - Coef: 2.1871 * 1.1
 - Hot coef: 0.546264 * 1.1 over 12 seconds (tick every 2 seconds)
-- Has an extra 60% chance to crit (TODO: Both ticks and base?)
+- Has an extra 60% chance to crit (Seems to be only on base)
+- Living Seed comes only out of the crit of the main part
 - Glyph of regrowth: Removes hot, make guaranteed crit
 - Get free casts from omen. Set up a setting for how many casts free. Perhaps just have it on/off?
 - TODO: How does Nature's Swiftness affect it?
