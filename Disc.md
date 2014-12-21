@@ -35,6 +35,8 @@ Increases damage by 5% per stack of Will (triggers from taking damage, 2 stacks 
 
 5% increased healing per evang stack (up to 5). 18 seconds, 30 second cd.
 
+The healing increase does not affect Atonement healing.
+
 ##### Empowered Archangel
 
 Next PoH or FH after Archangel 100% crit.
