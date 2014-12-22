@@ -61,7 +61,7 @@
 ##### Power Word: Shield
 - Mana cost: 3840
 - Cast time: instant
-- Coeff: 1.5435
+- Coeff: 1.5435 * 1.2
 - Factory: Glyph of PW:S procs mastery
 
 ##### Power Word: Solace
