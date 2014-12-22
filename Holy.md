@@ -1,0 +1,82 @@
+##### Binding Heal
+- Mana cost: 4644
+- Cast time: 1.5
+- Coeff: 1.32996 * 1.25 * 1.1 * 2
+- Factors: 1.25 Spiritual Healing, Binding Heal Glyph
+
+##### Flash Heal
+- Mana cost: 6624
+- Cast time: 1.5
+- Coeff: 3.32657 * 1.25 * 1.1
+- Factors: 1.25 Spiritual Healing
+
+##### Heal
+- Mana cost: 3200
+- Cast time: 2.5
+- Coeff: 3.3264 * 1.25 * 1.1
+- Factors: 1.25 Spiritual Healing, Serendipity
+
+##### Renew
+- Mana cost: 2400
+- Cast time: instant
+- Coeff: (0.22 + 0.44) * 1.25 * 1.15 * 1.1 * 5
+- Factors: 1.25 Spiritual Healing, 1.15 Rapid Renewal, 0.22 scales with mastery, 0.44 scales with haste
+
+##### Holy Word: Serenity
+- Mana cost: 2851
+- Cast time: instant
+- Coeff: 4.15294 * 1.1
+
+##### Holy Word: Sanctuary
+- Mana cost: 4000
+- Cast time: 0.5
+- Coeff: 00845775 * 1.1 * 15
+- Factors: Scales with haste, caps on 6
+
+##### Lightwell
+- Mana cost: 5920
+- Cast time: 0.5
+- Coeff: 1.0989 * 1.1 * 15
+- Factors: Scales with haste, Glyph of Deep Wells (+2 charges), Glyph of Lightwell (+50% heal)
+
+##### Power Word: Shield
+- Mana cost: 3840
+- Cast time: instant
+- Coeff: 15435
+- Factory: Glyph of PW:S procs mastery
+
+##### Power Word: Solace
+- Mana cost: -3200
+- Cast time: instant
+- Coeff: 1.8348 + 0.1989 * 9
+- Factors: second coeff scales with haste
+
+
+##### Circle of Healing
+- Mana cost: 7698
+- Cast time: instant
+- Coeff: 2.221666 * 1.1
+- Factors: Circle of Healing Glyph
+
+##### Prayer of Healing
+- Mana cost: 11405
+- Cast time: 2.5
+- Coeff: 2.21664*1.1
+- Factors: Serendipity
+
+##### Prayer of Mending
+- Mana cost: 3840
+- Cast time: 1.5
+- Coeff: 1.145 * 5(throu testing)
+- Factors: Glyph of Prayer of Mending, Words of Mending (adds 0.5 of a jump of bonusheal to every healing spell except Lightwell and Solace. Scales with manacost of spells)
+
+##### Divine Hymn
+- Mana cost: 7040
+- Cast time: 8
+- Coeff: 6.16 * 1.075
+- Factors: Heals the whole raid, 2nd 3rd and 4th tick are increased by +10%
+
+##### Cascade
+- Mana cost: 3840
+- Cast time: 1.5
+- Coeff: 0.8305 * 1.1
