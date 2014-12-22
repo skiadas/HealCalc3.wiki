@@ -33,7 +33,7 @@
 ##### Renew
 - Mana cost: 2400
 - Cast time: instant
-- Coeff: (0.22 + 0.44) * 1.25 * 1.15 * 1.1 * 5
+- Coeff: (0.22 + 0.44 * 5) * 1.25 * 1.15 * 1.1
 - Factors: 1.25 Spiritual Healing, 1.15 Rapid Renewal, 0.22 scales with mastery, 0.44 scales with haste
 
 ##### Saving Grace
