@@ -13,9 +13,9 @@
  Mastery effects every Spell except Power Word: Shield, Solace. Lightwell, Holy Word: Sanctuary and periodic healing of Renew are not increased by mastery, but by haste. Multristrike fully works on every spell.
 #### Spells
 ##### Binding Heal
-- Mana cost: 4644
+- Mana cost: 3440 (4644)
 - Cast time: 1.5
-- Coeff: 1.32996 * 1.25 * 1.1 * 2
+- Coeff: 1.32996 * 1.25 * 1.1 * 2 (3)
 - Factors: 1.25 Spiritual Healing, Binding Heal Glyph
 
 ##### Flash Heal
@@ -36,6 +36,11 @@
 - Coeff: (0.22 + 0.44) * 1.25 * 1.15 * 1.1 * 5
 - Factors: 1.25 Spiritual Healing, 1.15 Rapid Renewal, 0.22 scales with mastery, 0.44 scales with haste
 
+##### Saving Grace
+- Mana cost: 4800
+- Cast time: 1.5
+- Coeff: 6.3 * 1.1
+
 ##### Holy Word: Serenity
 - Mana cost: 2851
 - Cast time: instant
@@ -44,7 +49,7 @@
 ##### Holy Word: Sanctuary
 - Mana cost: 4000
 - Cast time: 0.5
-- Coeff: 00845775 * 1.1 * 15
+- Coeff: 0.0845775 * 1.1 * 15
 - Factors: Scales with haste, caps on 6
 
 ##### Lightwell
@@ -56,7 +61,7 @@
 ##### Power Word: Shield
 - Mana cost: 3840
 - Cast time: instant
-- Coeff: 15435
+- Coeff: 1.5435
 - Factory: Glyph of PW:S procs mastery
 
 ##### Power Word: Solace
@@ -78,6 +83,12 @@
 - Coeff: 2.21664*1.1
 - Factors: Serendipity
 
+##### Clarity of Purpose
+- Mana cost: 7360
+- Cast time: 2.5
+- Coeff: 1.1 * (1+ CurrentHealth/MaxHealth)
+- Factors: Scales with Health of your target, Serendipity
+
 ##### Prayer of Mending
 - Mana cost: 3840
 - Cast time: 1.5
@@ -94,3 +105,16 @@
 - Mana cost: 3840
 - Cast time: 1.5
 - Coeff: 0.8305 * 1.1
+- Factors: Caps on 31 targets
+
+##### Divine Star
+- Mana cost: 3200
+- Cast time: instant
+- Coeff: 0.566695 * 1.15 * 1.1 * 2 *6
+- Factors: 15% Hotfix, Hits 2 times, caps on 6 targets
+
+##### Halo
+- Mana cost: 5760
+- Cast time: 1.5
+- Coeff: 2.874 * 1.1
+- Factors: Caps on 6 targets
