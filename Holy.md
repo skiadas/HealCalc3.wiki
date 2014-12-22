@@ -1,3 +1,16 @@
+#### Passives
+##### Mysticism
+ +5% Intelligence
+##### Divine Providence
+ +5% to Multistrike Rating, +20% inreased Multristrikes. (1.26 to Rating, 1.2 to MS Raidbuff)
+##### Serendipity
+ proccs off Binding Heal and Flash Heal (Surge of Light included). Reduces casttime and manacost of next PoH or Heal by 20%/ 40%.
+ - maybe include as e.g. BH + BH + PoH Spells? Huge HPS and very good HPM.
+##### Words of Mending
+ Effectively adds 0.5725 healing to every spell you cast (except Solace and Lightwell)
+##### Scaling
+ Mastery effects every Spell except Lightwell, Holy Word: Sanctuary and periodic healing of Renew. These are instead increased by haste.
+#### Spells
 ##### Binding Heal
 - Mana cost: 4644
 - Cast time: 1.5
