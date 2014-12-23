@@ -163,10 +163,10 @@ TODO
 
 - Mana cost: 2.4% of base. 2.4% * 160000 = 3840
 - Cast time: instant
-- Coeff: 7.8
+- Coeff: 6
 - Can multistrike, can crit
 - Scales with versatility
-- No other factors (just shield mastery, sp, vers)
+- Other factors: 1.3 (Grace)
 
 TODO
 
@@ -174,8 +174,8 @@ TODO
 
 - Mana cost: 1.6% of base = 2560
 - Cast time: instant
-- Coeff: 0.7313  (wowhead tooltip wrong?)
-- Other factors: None
+- Coeff: 1.125 / 2  (wowhead tooltip wrong)
+- Other factors: 1.3 (Grace)
 - Targets: 5
 - Can crit, can multistrike
 
@@ -187,7 +187,7 @@ TODO
 - Cast time: 1.5 seconds
 - Coeff: 0.8305
 - Targets: up to 30
-- Other factors: 1.3 (grace)
+- Other factors: 1.3 (Grace)
 - Cooldown: 25 secs
 - TODO: Can multistrike, can crit
 
