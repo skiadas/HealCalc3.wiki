@@ -95,7 +95,7 @@ TODO
 
 ##### Flash Heal
 
-- Mana cost: 4.1& of base = 4.1% * 160000 = 6560 (Actual cost seems 10% more)
+- Mana cost: 4.14% of base = 4.14% * 160000 = 6624
 - Cast time: 1.5 seconds
 - Coefficient: 3.32657
 - Other factors: 1.3 (Grace), 1.25 (Spiritual Healing), an extra 1.1 ("Improved Renew")
