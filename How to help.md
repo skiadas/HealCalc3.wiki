@@ -6,6 +6,7 @@ If you have some time and want to help get the site back to a working state, her
 
 - We could use people with lvl 100 healers to do in-game testing as well as editing of the corresponding wiki page information. This is at the moment the most critical step, as I cannot test all classes and wowhead tooltips are not always 100% reliable.
 - If you have an artistic side, we could really use some help making the site look better.
+- We could really use people with Javascript skills to update the code.
 
 If you are interested in helping out with one of these, then you will need to create a (free) GitHub account, then add your information to the [[Collaborators|Collaborators]] page. No coding knowledge needed, but you will likely need to learn a little bit about GitHub's Markdown syntax, which is not unlike what you find in most Wikis.
 
