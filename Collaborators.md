@@ -7,3 +7,7 @@ Main classes: Disc, Druid
 Disc/Holy for now
 
 ### @Vatyrias
+
+### @rufatm
+
+Holy paladin. Professional developer.
