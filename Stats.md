@@ -27,7 +27,7 @@ Int = (1042 + GearInt + HeroicPresence? + delta) * 1.05 * 1.05 (raid buff)
 Spirit translates to combat regen. The formula for mana regen is:
 
 ```
-MP5 = 3197 + 2.064 * Spirit
+MP5 = 3200 + 2.061 * Spirit
 ```
 
 We start with 160k mana.
