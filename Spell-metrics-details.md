@@ -29,7 +29,7 @@ As per the second dimension, we have the following metric types:
 So this results in a total of 20 quantities to be computed:
 
 - basedirect = c * sp * vers
-- basehot = ctick * sp * vers
+- basehot = ctick * sp * vers * haste
 - baseshield = 0  (except for pally mastery or shield spells like PW:S/CoW)
 - baseother = 0   (except for pally beacon)
 - baseheal = basedirect + basehot + baseshield + baseother
