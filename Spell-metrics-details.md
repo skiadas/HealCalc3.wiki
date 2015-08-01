@@ -15,6 +15,7 @@ As per the first dimension we have the following "levels":
 - *mixed*: The actual effect of the spell. Builds on the base. Includes:
     - Multistrike
     - Number of Targets
+    - Other standard spec effects (e.g. Archangel)
 - *crit*: The amount provided by the critted spell. Builds on mixed. For instance Divine Aegis will enter here, as will Living Seed.
 - *average*: Average effect, combining "mixed" and "crit" based on crit percentage.
 
