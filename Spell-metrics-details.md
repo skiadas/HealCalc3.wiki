@@ -31,8 +31,8 @@ So this results in a total of 20 quantities to be computed:
 
 - basedirect = c * sp * vers * somemasteries
 - basehot = ctick * sp * vers * haste * somemasteries
-- baseshield = 0  (except for pally mastery or shield spells like PW:S/CoW)
-- baseother = 0   (except for pally beacon)
+- baseshield = cshield * sp * vers * somemasteries  (pally prob different)
+- baseother = cother (mostly 0) * sp * vers * somemasteries  (pally beacon different)
 - baseheal = basedirect + basehot + baseshield + baseother
 - mixeddirect = basedirect * mult * targets
 - mixedhot = basehot * mult * targets
